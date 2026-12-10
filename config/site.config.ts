@@ -32,6 +32,18 @@ export const siteConfig: SiteConfig = {
       slug: 'client-work',
       description: 'Freelance & Client Work articles and buying advice',
     },
+    {
+      id: 'category-4',
+      name: 'Plugin Reviews',
+      slug: 'plugin-reviews',
+      description: 'Plugin Reviews articles and buying advice',
+    },
+    {
+      id: 'category-5',
+      name: 'Design Trends',
+      slug: 'design-trends',
+      description: 'Design Trends articles and buying advice',
+    },
   ],
 };
 

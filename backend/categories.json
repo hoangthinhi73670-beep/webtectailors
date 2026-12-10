@@ -32,5 +32,27 @@
       "freelance workflow tips",
       "client onboarding checklist"
     ]
+  },
+  {
+    "slug": "plugin-reviews",
+    "name": "Plugin Reviews",
+    "keywords": [
+      "best wordpress plugins",
+      "seo plugin review",
+      "form plugin comparison",
+      "cache plugin review",
+      "backup plugin review"
+    ]
+  },
+  {
+    "slug": "design-trends",
+    "name": "Design Trends",
+    "keywords": [
+      "web design trends 2026",
+      "design trends that age well",
+      "typography trends",
+      "color trends web",
+      "ui trends to avoid"
+    ]
   }
 ]
