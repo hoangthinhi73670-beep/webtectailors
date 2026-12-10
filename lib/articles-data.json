@@ -1,36 +1,39 @@
 [
   {
-    "slug": "example-review-premium-product-x",
-    "title": "Example Review: Premium Product X Hands-On Test",
-    "date": "2026-01-15",
-    "category": "reviews",
+    "slug": "best-wordpress-themes-small-business",
+    "title": "Best WordPress Themes for Small Business: 2026 Picks",
+    "date": "2026-12-08",
+    "category": "theme-reviews",
     "tags": [
+      "wordpress",
+      "themes",
       "review",
-      "example",
-      "template"
+      "small business"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A complete example review article demonstrating the template's frontmatter fields, rating badge, price display and pinned carousel placement.",
-    "content": "# Example Review: Premium Product X Hands-On Test\n\nThis is a **pinned example article**. Articles with `pinned: true` appear in the homepage hero carousel first. Copy this file, change the frontmatter values, and you have a new published article.\n\n## Why Trust Our Reviews\n\nOur testing process covers four dimensions:\n\n- **Performance** — lab-tested under standardized conditions\n- **Build quality** — 30-day continuous use assessment\n- **Value** — compared against 5 competitors in the same price bracket\n- **Support** — warranty and after-sales responsiveness\n\n> Tip: blockquotes, tables, and lists are all styled by the built-in typography system.\n\n## Spec Comparison\n\n| Parameter | Product X | Competitor A | Competitor B |\n|-----------|-----------|--------------|--------------|\n| Weight | 1.2 kg | 1.4 kg | 0.9 kg |\n| Battery life | 12 h | 10 h | 8 h |\n| Warranty | 2 years | 1 year | 2 years |\n| Price | $299 | $349 | $259 |\n\n## Who Should Buy It\n\n**Recommended for:** enthusiasts who need top-tier performance and don't mind paying a premium.\n\n**Skip it if:** you only use it occasionally — Competitor B offers 80% of the performance at a lower price.\n\n## Verdict\n\nProduct X earns its price with excellent performance and a two-year warranty. [Check current price here](https://example.com/affiliate-link) — this is where your affiliate link goes.\n\n*Rating: 4.7/5 — update the `rating` field in frontmatter to change the star badge.*",
-    "rating": 4.7,
-    "price": "$299",
+    "author": "WebTec Tailors Team",
+    "featuredImage": "https://images.unsplash.com/photo-1487338875411-8880f74114a2?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHx3ZWIlMjBkZXNpZ25lciUyMHdvcmtzcGFjZXxlbnwwfDB8fHwxNzk2OTE3Mzg1fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "The small-business theme shortlist, chosen for speed, update records and customiser sanity — plus the premium-vs-free test that saves most buyers £60 a year.",
+    "content": "# Best WordPress Themes for Small Business: 2026 Picks\n\nA small-business theme has three jobs: load fast, look credible, and survive updates. Most fail quietly on the third. Here's how we shortlist for client work.\n\n## The Criteria That Actually Predict Quality\n\n1. **Update cadence** — a theme updated within the last 90 days is alive; one updated two years ago is abandoned risk\n2. **Stated WordPress version compatibility** — check on the theme's page, not the demo\n3. **Page-weight discipline** — a demo that loads 4MB of scripts will load 4MB on your site\n4. **Where support lives** — a real forum or ticket system, not a comments section\n\n## The Shortlist by Business Type\n\n| Business shape | Theme direction | Why |\n|---|---|---|\n| Local service (trades, clinics) | Lightweight business themes (Astra/Kadence class) | Fast, forms-ready, no bloat |\n| Restaurant / venue | Purpose-built restaurant themes | Menus, reservations, hours built in |\n| Portfolio / studio | Minimal portfolio themes | The work is the design; the theme should be quiet |\n| Content + services blog | Editorial themes | Typographic backbone for content-led SEO |\n| Small store (WooCommerce) | Storefront-native themes | Checkout-optimised by default |\n\n**The pattern across all of them:** the modern block-editor theme, light and unopinionated, styled by a page builder or the customiser. The heavyweight \"multipurpose\" theme with 200 demo sites is the category's trap — those demos are marketing, and every one you don't use still ships code.\n\n## The Free-vs-Premium Test\n\nFree themes from the WordPress directory now cover most small-business needs honestly. Pay for premium when you need: a specific demo to match your industry, bundled support from a real company, or advanced theme options. **Never** pay for a theme whose premium version mainly removes a footer credit — that's £60 for a one-line edit.\n\n## The Migration Question\n\nChanging themes later is a real cost: customiser settings and widget areas don't transfer. So decide the *shape* now (header style, content layout) and it's a 30-minute change later; decide it wrong and it's a rebuild. Sketch the three key pages before installing anything.\n\n## Verdict\n\nAstra or Kadence (free) + a page-builder-free block layout is our default build for 80% of small-business sites: fast, maintainable, cheap, and still lookable in five years. The theme is the suit, not the client — spend the savings on photography and copy.\n\n---\n\n*Cover photo: Photo by Tran Mau Tri Tam ✪ on Unsplash*",
+    "rating": 4.5,
+    "price": "£0–£60",
     "pinned": true
   },
   {
-    "slug": "example-buying-guide-first-product",
-    "title": "Example Buying Guide: How to Choose Your First Product",
-    "date": "2026-01-16",
-    "category": "guides",
+    "slug": "how-to-price-small-business-website",
+    "title": "How to Price a Small Business Website",
+    "date": "2026-12-09",
+    "category": "client-work",
     "tags": [
-      "buying-guide",
-      "beginner",
-      "example"
+      "pricing",
+      "freelance",
+      "client work",
+      "business"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A walkthrough of a standard buying guide structure: needs analysis, budget tiers, feature checklist, and final recommendations.",
-    "content": "# Example Buying Guide: How to Choose Your First Product\n\nBuying guides target readers early in the purchase funnel. A proven structure:\n\n## 1. Define Your Needs\n\nAnswer three questions before comparing anything:\n\n1. **What problem are you solving?** Write it down in one sentence.\n2. **How often will you use it?** Daily use justifies a higher budget.\n3. **What's your hard budget cap?** Include accessories and consumables.\n\n## 2. Know the Three Price Tiers\n\n- **Budget ($50–100):** reliable basics, fewer convenience features\n- **Mid-range ($100–300):** best value for most buyers\n- **Premium ($300+):** marginal gains, better build and support\n\n## 3. The Feature Checklist\n\nRate each candidate on the features that actually matter to you:\n\n| Feature | Must-have? | Product X | Product Y |\n|---------|-----------|-----------|-----------|\n| Fast charging | Yes | ✅ | ✅ |\n| App control | Nice to have | ✅ | ❌ |\n| Offline mode | Yes | ❌ | ✅ |\n\n## 4. Final Recommendation\n\nGive one clear pick per budget tier, then link to your full reviews:\n\n- Best overall: [Product X review](/article/example-review-premium-product-x)\n- Best budget: your pick here\n- Best premium: your pick here\n\n---\n\nDuplicate this file as a starting point for every new guide.",
+    "author": "WebTec Tailors Team",
+    "featuredImage": "https://images.unsplash.com/photo-1487523117656-d5d117ad47c5?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHx3ZWIlMjBkZXNpZ25lciUyMHdvcmtzcGFjZXxlbnwwfDB8fHwxNzk2OTE3Mzg1fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "The pricing framework for freelance web work: the three-cost model, why hourly rates punish efficiency, and the package structure that closes deals without scope creep.",
+    "content": "# How to Price a Small Business Website\n\nPricing is where freelancers bleed — usually from undercharging, sometimes from scope they never priced at all. This is the framework we use after two decades of quoting and learning.\n\n## The Three Costs Every Quote Must Cover\n\n1. **Build time** — the hours between kickoff and launch\n2. **The invisible third** — calls, revisions, emails, \"quick questions\", launch-day hand-holding. It's 25–40% of build time and it's real work\n3. **Your overheads and the gap between projects** — hardware, software, tax, insurance, and the weeks you're pitching instead of building\n\nMost freelance quotes cover #1 and hope. Price all three, and the number that feels \"too high\" is merely the honest one.\n\n## Why Hourly Rates Punish You for Getting Good\n\nThe faster you build, the less you earn per site — you're billing your improvement as a discount. Fixed-price packages flip it: your speed becomes your margin. Charge for the outcome (a launched site), not the hours it took someone better to do in fewer of them.\n\n## The Package Structure That Works\n\n| Package | Contains | Priced at |\n|---|---|---|\n| Presence | 4–5 pages, contact form, mobile-first, basic SEO setup | Entry tier |\n| Presence+ Content | + copywriting for key pages, photography direction | Mid tier |\n| Growth | + blog setup, analytics, monthly maintenance retainer | Recurring |\n\nThree tiers, the middle one pre-anchored as the sensible choice. The maintenance retainer is the quiet business model: £50-90/month × a stable of sites compounds faster than launches ever will.\n\n## The Scope-Creep Armour\n\n- **Itemise inclusions AND exclusions** — \"logo design, copywriting and stock photography are not included\" saves three painful conversations\n- **Two revision rounds in the price**, further rounds at a stated hourly rate\n- **Content deadline clause** — the project clock stops when you're waiting on their text, because content delays are the #1 schedule killer\n- **Deposit (30–50%) before work starts** — filters non-clients better than any contract clause\n\n## Reading the Client Before the Price\n\nBudget-first questions work: \"Sites like this typically run £X–£Y — where does that sit against what you'd planned?\" Their answer saves you from discovering the gap after quoting. And the client who negotiates hardest on the smallest scope is telling you exactly what the project will feel like for six weeks.\n\nPrice honestly, package the outcome, armour the scope — and let the cheap clients go somewhere else. They were never profitable for anyone.\n\n---\n\n*Cover photo: Photo by Tran Mau Tri Tam ✪ on Unsplash*",
+    "rating": 4.4,
     "pinned": false
   }
 ]
