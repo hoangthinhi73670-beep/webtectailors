@@ -6,7 +6,7 @@ category: "web-design-guides"
 author: "WebTec Tailors Team"
 date: "2026-12-04"
 tags: ["mobile", "responsive", "design", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1542744094-3a31f272c490?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxjb2RlJTIwZWRpdG9yJTIwd2ViJTIwZGVzaWdufGVufDB8MHx8fDE3OTY5MTkwMDd8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/web-design-guides/seed_c49e610f95.jpg"
 ---
 
 # Mobile-First Design: The Six Adjustments That Matter

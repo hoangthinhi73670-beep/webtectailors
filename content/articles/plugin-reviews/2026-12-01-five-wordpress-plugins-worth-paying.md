@@ -8,7 +8,7 @@ date: "2026-12-01"
 tags: ["plugins", "wordpress", "review"]
 rating: 4.1
 price: "£30-90/yr"
-featuredImage: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHx3b3JkcHJlc3MlMjBkYXNoYm9hcmQlMjBjb2RlfGVufDB8MHx8fDE3OTY5MjE5MjR8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/plugin-reviews/seed_164b5890ae.jpg"
 ---
 
 # Five WordPress Plugins Worth Paying For

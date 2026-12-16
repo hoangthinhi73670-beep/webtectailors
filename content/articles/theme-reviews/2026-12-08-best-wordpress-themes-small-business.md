@@ -8,7 +8,7 @@ date: "2026-12-08"
 tags: ["wordpress", "themes", "review", "small business"]
 rating: 4.5
 price: "£0–£60"
-featuredImage: "https://images.unsplash.com/photo-1487338875411-8880f74114a2?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHx3ZWIlMjBkZXNpZ25lciUyMHdvcmtzcGFjZXxlbnwwfDB8fHwxNzk2OTE3Mzg1fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/theme-reviews/seed_1200d8b804.jpg"
 pinned: true
 ---
 

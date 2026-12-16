@@ -7,7 +7,7 @@ author: "WebTec Tailors Team"
 date: "2026-12-09"
 tags: ["pricing", "freelance", "client work", "business"]
 rating: 4.4
-featuredImage: "https://images.unsplash.com/photo-1487523117656-d5d117ad47c5?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHx3ZWIlMjBkZXNpZ25lciUyMHdvcmtzcGFjZXxlbnwwfDB8fHwxNzk2OTE3Mzg1fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/client-work/seed_65da37026e.jpg"
 ---
 
 # How to Price a Small Business Website

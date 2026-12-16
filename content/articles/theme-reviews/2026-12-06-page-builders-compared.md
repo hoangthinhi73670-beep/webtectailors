@@ -8,7 +8,7 @@ date: "2026-12-06"
 tags: ["page builders", "wordpress", "comparison", "review"]
 rating: 4.0
 price: "£0-£199/yr"
-featuredImage: "https://images.unsplash.com/photo-1585076641399-5c06d1b3365f?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHw0fHxjb2RlJTIwZWRpdG9yJTIwd2ViJTIwZGVzaWdufGVufDB8MHx8fDE3OTY5MTkwMDd8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/theme-reviews/seed_0198392359.jpg"
 ---
 
 # Page Builders Compared: Elementor vs Gutenberg vs Beaver Builder

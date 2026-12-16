@@ -6,7 +6,7 @@ category: "web-design-guides"
 author: "WebTec Tailors Team"
 date: "2026-12-03"
 tags: ["homepage", "design", "conversion", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1559028012-481c04fa702d?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxjb2RlJTIwZWRpdG9yJTIwd2ViJTIwZGVzaWdufGVufDB8MHx8fDE3OTY5MTkwMDd8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/web-design-guides/seed_8051e0a1a3.jpg"
 ---
 
 # Homepage Design: The Above-the-Fold Decisions

@@ -6,7 +6,7 @@ category: "design-trends"
 author: "WebTec Tailors Team"
 date: "2026-12-02"
 tags: ["trends", "design", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHx3b3JkcHJlc3MlMjBkYXNoYm9hcmQlMjBjb2RlfGVufDB8MHx8fDE3OTY5MjE5MjR8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/design-trends/seed_3b92efa730.jpg"
 ---
 
 # Design Trends That Age Well (And Those That Don't)
