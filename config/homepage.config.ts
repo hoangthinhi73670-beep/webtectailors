@@ -23,8 +23,8 @@ export const homepageConfig = {
   },
 
   categoryMapping: {
-    destinations: ["theme","review"],
-    guides: ["web-design","guide","client"],
+    destinations: ["theme-review","plugin-review","comparison","best-wp"],
+    guides: ["guide","design"],
   },
 
   autoDetection: {
@@ -34,27 +34,27 @@ export const homepageConfig = {
   },
 
   copy: {
-    heroSubtitle: 'Tailored Web Design Advice',
-    heroFallbackDescription: 'Theme reviews and design guides, cut to fit your project.',
+    heroSubtitle: 'Trusted Reviews & Honest Verdicts',
+    heroFallbackDescription: 'Independent reviews and comparisons from WebTec Tailors.',
     heroCtaText: 'Read The Review',
 
-    featuredEyebrow: 'Recently Fitted',
-    featuredTitle: 'Recently Fitted',
+    featuredEyebrow: "What's Hot",
+    featuredTitle: 'Featured Reviews',
 
-    destinationsEyebrow: 'Fabric',
-    destinationsTitle: 'Theme & Template Reviews',
-    destinationsSubtitle: 'Themes and builders tailored to your project',
+    destinationsEyebrow: 'Head-to-Head',
+    destinationsTitle: 'Comparisons & Verdicts',
+    destinationsSubtitle: 'Plugin Reviews tested side by side, priced honestly',
 
-    guidesEyebrow: 'Measure Twice',
-    guidesTitle: 'Web Design Guides',
+    guidesEyebrow: 'Decide',
+    guidesTitle: 'Buying Guides',
 
     latestEyebrow: 'Fresh',
-    latestTitle: 'Latest Articles',
+    latestTitle: 'Latest Reviews & Comparisons',
 
-    emptyStateTitle: 'Taking Measurements',
-    emptyStateDescription: 'New design guides are being cut right now.',
+    emptyStateTitle: 'Reviews In Progress',
+    emptyStateDescription: 'Our review bench is working on the next batch of comparisons.',
 
-    newsletterTitle: 'Cut a Better Website',
-    newsletterDescription: 'Design guides and theme reviews for builders',
+    newsletterTitle: 'Don\'t Buy The Wrong One',
+    newsletterDescription: 'Weekly verdicts, price checks and new comparisons',
   },
 };

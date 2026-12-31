@@ -1,58 +1,66 @@
-[
-  {
-    "slug": "theme-reviews",
-    "name": "Theme & Template Reviews",
-    "keywords": [
-      "best wordpress themes 2026",
-      "wordpress theme review",
-      "website template comparison",
-      "page builder comparison",
-      "premium theme worth it",
-      "multipurpose theme review"
-    ]
-  },
-  {
-    "slug": "web-design-guides",
-    "name": "Web Design Guides",
-    "keywords": [
-      "small business website guide",
-      "website design tips",
-      "homepage design guide",
-      "mobile first design basics",
-      "website copywriting guide"
-    ]
-  },
-  {
-    "slug": "client-work",
-    "name": "Freelance & Client Work",
-    "keywords": [
-      "web design pricing guide",
-      "client project guide",
-      "web design contract basics",
-      "freelance workflow tips",
-      "client onboarding checklist"
-    ]
-  },
-  {
-    "slug": "plugin-reviews",
-    "name": "Plugin Reviews",
-    "keywords": [
-      "best wordpress plugins",
-      "seo plugin review",
-      "form plugin comparison",
-      "cache plugin review",
-      "backup plugin review"
-    ]
-  },
-  {
-    "slug": "design-trends",
-    "name": "Design Trends",
-    "keywords": [
-      "web design trends 2026",
-      "design trends that age well",
-      "typography trends",
-      "color trends web",
-      "ui trends to avoid"
-    ]
-  }
-]
+{
+  "market": "UK",
+  "industry": "WordPress themes and plugins",
+  "rss_sources": [
+    "https://wptavern.com/feed/",
+    "https://css-tricks.com/feed/",
+    "https://www.smashingmagazine.com/feed/"
+  ],
+  "categories": [
+    {
+      "slug": "theme-reviews",
+      "name": "Theme Reviews",
+      "keywords": [
+        "wordpress theme honest review",
+        "best budget wp theme",
+        "theme performance review",
+        "premium theme worth it",
+        "theme builder review"
+      ]
+    },
+    {
+      "slug": "plugin-reviews",
+      "name": "Plugin Reviews",
+      "keywords": [
+        "plugin honest review",
+        "best free plugin review",
+        "plugin worth the money",
+        "seo plugin review",
+        "form plugin review"
+      ]
+    },
+    {
+      "slug": "theme-comparisons",
+      "name": "Theme Comparisons",
+      "keywords": [
+        "theme vs theme comparison",
+        "generatepress vs competitors",
+        "best theme for speed compared",
+        "page builder vs theme",
+        "theme pricing compared"
+      ]
+    },
+    {
+      "slug": "web-design-guides",
+      "name": "Web Design Guides",
+      "keywords": [
+        "web design guide",
+        "layout principles guide",
+        "colour guide for sites",
+        "typography for web guide",
+        "conversion design guide"
+      ]
+    },
+    {
+      "slug": "best-wp-picks",
+      "name": "Best WP Picks",
+      "keywords": [
+        "best wordpress stack",
+        "best value wp plugins",
+        "best theme picks",
+        "best wp hosting picks",
+        "best budget wp tools"
+      ]
+    }
+  ]
+}

@@ -16,37 +16,36 @@ export const siteConfig: SiteConfig = {
   categories: [
     {
       id: 'category-1',
-      name: 'Theme & Template Reviews',
+      name: 'Theme Reviews',
       slug: 'theme-reviews',
-      description: 'Theme & Template Reviews articles and buying advice',
+      description: 'WordPress themes reviewed on real builds',
     },
     {
       id: 'category-2',
-      name: 'Web Design Guides',
-      slug: 'web-design-guides',
-      description: 'Web Design Guides articles and buying advice',
+      name: 'Plugin Reviews',
+      slug: 'plugin-reviews',
+      description: 'Plugins reviewed on utility and bloat',
     },
     {
       id: 'category-3',
-      name: 'Freelance & Client Work',
-      slug: 'client-work',
-      description: 'Freelance & Client Work articles and buying advice',
+      name: 'Theme Comparisons',
+      slug: 'theme-comparisons',
+      description: 'Themes compared on speed, flexibility and price',
     },
     {
       id: 'category-4',
-      name: 'Plugin Reviews',
-      slug: 'plugin-reviews',
-      description: 'Plugin Reviews articles and buying advice',
+      name: 'Web Design Guides',
+      slug: 'web-design-guides',
+      description: 'Design decisions for working websites',
     },
     {
       id: 'category-5',
-      name: 'Design Trends',
-      slug: 'design-trends',
-      description: 'Design Trends articles and buying advice',
+      name: 'Best WP Picks',
+      slug: 'best-wp-picks',
+      description: 'The WordPress stack we would pay for',
     },
   ],
 };
-
 
 /** 分类 slug → 展示名（文章卡片/标签等处避免直接显示 slug） */
 export function categoryName(slug: string): string {
