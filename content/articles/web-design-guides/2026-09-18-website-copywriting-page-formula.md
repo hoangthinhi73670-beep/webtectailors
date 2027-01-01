@@ -1,7 +1,7 @@
 ---
 title: "Website Copywriting: The Page Formula That Converts"
 slug: "website-copywriting-page-formula"
-excerpt: "The before/after of the same business written two ways — the copy formula (specificity, proof, objection handling) that turns the same design into a converting one."
+excerpt: "The before/after of the same business written two ways — the copy formula (specificity, proof, objection handling that turns the same design into a converting one."
 category: "web-design-guides"
 author: "WebTec Tailors Team"
 date: "2026-09-18"

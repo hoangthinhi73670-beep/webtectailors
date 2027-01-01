@@ -1,5 +1,5 @@
 ---
-title: "Best WordPress Themes for Small Business: 2025 Picks"
+title: "Best WordPress Themes for Small Business: Picks"
 slug: "best-wordpress-themes-small-business"
 excerpt: "The small-business theme shortlist, chosen for speed, update records and customiser sanity — plus the premium-vs-free test that saves most buyers £60 a year."
 category: "theme-reviews"

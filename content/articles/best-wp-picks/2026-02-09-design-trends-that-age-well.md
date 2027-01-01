@@ -1,5 +1,5 @@
 ---
-title: "Design Trends That Age Well (And Those That Don't)"
+title: "Design Trends That Age Well (And Those That Don't"
 slug: "design-trends-that-age-well"
 excerpt: "Trends sort into two classes: technique evolutions that compound and aesthetic fads that timestamp. The separation logic, and the six dated tells to avoid."
 category: best-wp-picks
